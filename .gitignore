@@ -1,0 +1,11 @@
+# Kernel build output
+/cactus/out/
+
+# Preserve original upstream Git metadata locally
+/cactus/.git.upstream-backup/
+
+# Temporary files
+*.tmp
+*.swp
+*.swo
+*~
