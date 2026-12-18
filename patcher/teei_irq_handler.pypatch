@@ -1,0 +1,6 @@
+# pypatch v2
+--- drivers/misc/mediatek/teei/300/tz_driver/irq_register.c
++++ drivers/misc/mediatek/teei/300/tz_driver/irq_register.c
+[replace 237]
+- \T1struct tz_driver_state *s = get_tz_drv_state();
++

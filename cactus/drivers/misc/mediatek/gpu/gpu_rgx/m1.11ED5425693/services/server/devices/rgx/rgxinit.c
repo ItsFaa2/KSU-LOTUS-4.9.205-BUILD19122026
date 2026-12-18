@@ -848,8 +848,10 @@ PVRSRV_ERROR RGXVirtPopulateLMASubArenas(PVRSRV_DEVICE_NODE	*psDeviceNode,
 		IMG_UINT32          aui32OSidMax[GPUVIRT_VALIDATION_NUM_REGIONS][GPUVIRT_VALIDATION_NUM_OS],
 		IMG_BOOL            bEnableTrustedDeviceAceConfig)
 {
+#if defined(SUPPORT_GPUVIRT_VALIDATION) && defined(EMULATOR)
 	PVRSRV_RGXDEV_INFO *psDevInfo;
 	psDevInfo = (PVRSRV_RGXDEV_INFO *) psDeviceNode->pvDevice;
+#endif
 
 #if defined(SUPPORT_GPUVIRT_VALIDATION)
 	{

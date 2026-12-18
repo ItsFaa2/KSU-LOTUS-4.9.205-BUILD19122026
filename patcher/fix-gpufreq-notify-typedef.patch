@@ -1,0 +1,28 @@
+diff --git a/drivers/misc/mediatek/base/power/mt6765/mtk_gpufreq.h b/drivers/misc/mediatek/base/power/mt6765/mtk_gpufreq.h
+--- a/drivers/misc/mediatek/base/power/mt6765/mtk_gpufreq.h
++++ b/drivers/misc/mediatek/base/power/mt6765/mtk_gpufreq.h
+@@ -32,7 +32,10 @@ struct mt_gpufreq_power_table_info {
+ 	unsigned int gpufreq_power;
+ };
+
++#ifndef GPUFREQ_POWER_LIMIT_NOTIFY_DEFINED
++#define GPUFREQ_POWER_LIMIT_NOTIFY_DEFINED
+ typedef void (*gpufreq_power_limit_notify)(unsigned int); /* legacy */
++#endif
+
+ /****************************
+  * MTK GPUFREQ API
+diff --git a/drivers/misc/mediatek/gpu/gpu_rgx/m1.11ED5425693/services/system/rgx_mtk/mt6765/mtk_mfgsys.h b/drivers/misc/mediatek/gpu/gpu_rgx/m1.11ED5425693/services/system/rgx_mtk/mt6765/mtk_mfgsys.h
+--- a/drivers/misc/mediatek/gpu/gpu_rgx/m1.11ED5425693/services/system/rgx_mtk/mt6765/mtk_mfgsys.h
++++ b/drivers/misc/mediatek/gpu/gpu_rgx/m1.11ED5425693/services/system/rgx_mtk/mt6765/mtk_mfgsys.h
+@@ -78,7 +78,10 @@ int gpu_pm_restore_noirq(struct device *device);
+ #endif
+
+ typedef void (*gpufreq_input_boost_notify)(unsigned int);
++#ifndef GPUFREQ_POWER_LIMIT_NOTIFY_DEFINED
++#define GPUFREQ_POWER_LIMIT_NOTIFY_DEFINED
+ typedef void (*gpufreq_power_limit_notify)(unsigned int);
++#endif
+
+ #define INPUT_BOOST_CB mt_gpufreq_input_boost_notify_registerCB
+ #define POWER_LIMIT_CB mt_gpufreq_power_limit_notify_registerCB

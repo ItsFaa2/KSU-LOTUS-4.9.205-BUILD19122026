@@ -1,0 +1,16 @@
+diff --git a/cactus/drivers/misc/mediatek/gpu/gpu_rgx/m1.11ED5425693/services/system/common/env/linux/dma_support.c b/cactus/drivers/misc/mediatek/gpu/gpu_rgx/m1.11ED5425693/services/system/common/env/linux/dma_support.c
+--- a/cactus/drivers/misc/mediatek/gpu/gpu_rgx/m1.11ED5425693/services/system/common/env/linux/dma_support.c
++++ b/cactus/drivers/misc/mediatek/gpu/gpu_rgx/m1.11ED5425693/services/system/common/env/linux/dma_support.c
+@@ -422,5 +422,4 @@ void SysDmaDeregisterForIoRemapping(DMA_ALLOC *psDmaAlloc)
+ {
+-	size_t uiSize;
+ 	IMG_UINT32 ui32Idx;
+
+ 	if (psDmaAlloc == NULL ||
+@@ -433,6 +432,5 @@ void SysDmaDeregisterForIoRemapping(DMA_ALLOC *psDmaAlloc)
+ 		return;
+ 	}
+
+-	uiSize = PVR_ALIGN(psDmaAlloc->ui64Size, PAGE_SIZE);
+
+ 	/* Remove specified entries from list of I/O remap entries */

@@ -1,0 +1,6 @@
+# pypatch v2
+--- drivers/misc/mediatek/teei/300/tz_driver/teei_smc_call.c
++++ drivers/misc/mediatek/teei/300/tz_driver/teei_smc_call.c
+[replace 200]
+- \T1int ret = 50;
++

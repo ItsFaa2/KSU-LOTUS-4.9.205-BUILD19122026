@@ -2111,11 +2111,15 @@ asmlinkage int vprintk_emit(int facility, int level,
 	int printed_len = 0;
 	int nmi_message_lost;
 	bool in_sched = false;
+#ifdef CONFIG_PRINTK_MT_PREFIX
 	int in_irq_disable;
+#endif
 	/* cpu currently holding logbuf_lock in this function */
 	static unsigned int logbuf_cpu = UINT_MAX;
 
+#ifdef CONFIG_PRINTK_MT_PREFIX
 	in_irq_disable = irqs_disabled();
+#endif
 
 	if (level == LOGLEVEL_SCHED) {
 		level = LOGLEVEL_DEFAULT;

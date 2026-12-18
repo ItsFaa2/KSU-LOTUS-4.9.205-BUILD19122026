@@ -420,7 +420,6 @@ PVRSRV_ERROR SysDmaRegisterForIoRemapping(DMA_ALLOC *psDmaAlloc)
  ******************************************************************************/
 void SysDmaDeregisterForIoRemapping(DMA_ALLOC *psDmaAlloc)
 {
-	size_t uiSize;
 	IMG_UINT32 ui32Idx;
 
 	if (psDmaAlloc == NULL ||
@@ -433,7 +432,6 @@ void SysDmaDeregisterForIoRemapping(DMA_ALLOC *psDmaAlloc)
 		return;
 	}
 
-	uiSize = PVR_ALIGN(psDmaAlloc->ui64Size, PAGE_SIZE);
 
 	/* Remove specified entries from list of I/O remap entries */
 	for (ui32Idx = 0; ui32Idx < DMA_MAX_IOREMAP_ENTRIES; ++ui32Idx)

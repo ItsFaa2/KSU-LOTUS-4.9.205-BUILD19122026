@@ -11,6 +11,7 @@
 # GNU General Public License for more details.
 
 #include $(srctree)/drivers/misc/mediatek/Makefile.custom
+ccflags-y += -I$(src)/../common/include -I$(src)/../../../mtprof -I$(src)/../tz_dcih
 
 ccflags-y += -I$(src) -I$(src)/include
 

@@ -1,0 +1,11 @@
+diff --git a/cactus/drivers/misc/mediatek/gpu/gpu_rgx/m1.11ED5425693/services/server/devices/rgx/rgxinit.c b/cactus/drivers/misc/mediatek/gpu/gpu_rgx/m1.11ED5425693/services/server/devices/rgx/rgxinit.c
+--- a/cactus/drivers/misc/mediatek/gpu/gpu_rgx/m1.11ED5425693/services/server/devices/rgx/rgxinit.c
++++ b/cactus/drivers/misc/mediatek/gpu/gpu_rgx/m1.11ED5425693/services/server/devices/rgx/rgxinit.c
+@@ -850,5 +850,7 @@
+ {
++#if defined(SUPPORT_GPUVIRT_VALIDATION) && defined(EMULATOR)
+ 	PVRSRV_RGXDEV_INFO *psDevInfo;
+ 	psDevInfo = (PVRSRV_RGXDEV_INFO *) psDeviceNode->pvDevice;
++#endif
+
+ #if defined(SUPPORT_GPUVIRT_VALIDATION)

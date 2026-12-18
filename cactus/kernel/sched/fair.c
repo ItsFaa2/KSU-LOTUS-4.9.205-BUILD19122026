@@ -7211,7 +7211,6 @@ static inline int find_best_target(struct task_struct *p, int *backup_cpu,
 	unsigned long target_capacity = ULONG_MAX;
 	unsigned long min_wake_util = ULONG_MAX;
 	unsigned long target_max_spare_cap = 0;
-	unsigned long target_util = ULONG_MAX;
 	unsigned long best_active_util = ULONG_MAX;
 	unsigned long target_idle_max_spare_cap = 0;
 	unsigned long task_clamped_util = task_uclamped_min_w_ceiling(p);
@@ -7509,7 +7508,6 @@ static inline int find_best_target(struct task_struct *p, int *backup_cpu,
 
 			target_max_spare_cap = capacity - min_capped_util;
 			target_capacity = capacity_orig;
-			target_util = new_util;
 			target_cpu = i;
 		}
 
@@ -9845,7 +9843,9 @@ static struct sched_group *find_busiest_group(struct lb_env *env)
 	struct sg_lb_stats *local, *busiest;
 	struct sd_lb_stats sds;
 	int local_cpu = 0, busiest_cpu = 0, intra = 0;
+#ifdef CONFIG_MTK_SCHED_TRACE
 	struct cpumask *busiest_cpumask;
+#endif
 
 	init_sd_lb_stats(&sds);
 
@@ -9858,7 +9858,9 @@ static struct sched_group *find_busiest_group(struct lb_env *env)
 	update_system_overutilized(env);
 
 	if (sds.busiest) {
+#ifdef CONFIG_MTK_SCHED_TRACE
 		busiest_cpumask = sched_group_cpus(sds.busiest);
+#endif
 		local_cpu = env->dst_cpu;
 		busiest_cpu = group_first_cpu(sds.busiest);
 

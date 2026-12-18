@@ -50,6 +50,12 @@ PVRSRV_ERROR MTKSystemPostPowerState(PVRSRV_SYS_POWER_STATE eNewPowerState);
 int MTKRGXDeviceInit(PVRSRV_DEVICE_CONFIG *psDevConfig);
 int MTKRGXDeviceDeInit(PVRSRV_DEVICE_CONFIG *psDevConfig);
 
+unsigned int MTKCommitFreqForPVR(unsigned long ui32NewFreq);
+unsigned int MTKGetCustomBoostGpuFreq(void);
+unsigned int MTKGetCustomUpBoundGpuFreq(void);
+void mtk_fdvfs_update_cur_freq(int ui32GPUFreq);
+void MTKSaveFrame(const char func_name[]);
+
 extern int spm_mtcmos_ctrl_mfg0(int state);
 extern int spm_mtcmos_ctrl_mfg1(int state);
 extern int spm_mtcmos_ctrl_mfg2(int state);
@@ -79,7 +85,10 @@ int gpu_pm_restore_noirq(struct device *device);
 #endif
 
 typedef void (*gpufreq_input_boost_notify)(unsigned int);
+#ifndef GPUFREQ_POWER_LIMIT_NOTIFY_DEFINED
+#define GPUFREQ_POWER_LIMIT_NOTIFY_DEFINED
 typedef void (*gpufreq_power_limit_notify)(unsigned int);
+#endif
 
 #define INPUT_BOOST_CB mt_gpufreq_input_boost_notify_registerCB
 #define POWER_LIMIT_CB mt_gpufreq_power_limit_notify_registerCB

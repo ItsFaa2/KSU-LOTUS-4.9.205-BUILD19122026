@@ -1,0 +1,7 @@
+# pypatch v2
+--- drivers/misc/mediatek/gpu/gpu_rgx/m1.11ED5425693/kernel/drivers/staging/imgtec/pvr_fence.c
++++ drivers/misc/mediatek/gpu/gpu_rgx/m1.11ED5425693/kernel/drivers/staging/imgtec/pvr_fence.c
+[delete 136]
+-\T2const char *fence_value_str = "unknown fence value";
+[delete 161]
+-\T3fence_value_str = value;

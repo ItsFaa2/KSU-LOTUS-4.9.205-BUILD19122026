@@ -1,0 +1,9 @@
+# pypatch v2
+--- net/ipv6/exthdrs_core.c
++++ net/ipv6/exthdrs_core.c
+[replace 190]
+- \T1unsigned int len;
+[replace 207]
+- \T1len = skb->len - start;
+[replace 279]
+- \T3len -= hdrlen;

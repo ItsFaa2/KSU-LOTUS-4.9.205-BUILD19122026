@@ -1,0 +1,26 @@
+--- a/cactus/drivers/misc/mediatek/gpu/gpu_rgx/m1.11ED5425693/services/system/rgx_mtk/mt6765/mtk_mfgsys.c
++++ b/cactus/drivers/misc/mediatek/gpu/gpu_rgx/m1.11ED5425693/services/system/rgx_mtk/mt6765/mtk_mfgsys.c
+@@ -97,16 +97,16 @@
+ static IMG_UINT32 g_sys_dvfs_time_ms;
+ #endif
+ 
++
++static IMG_UINT32 gpu_power;
++static IMG_UINT32 gpu_dvfs_enable;
++static IMG_UINT32 gpu_debug_enable;
++
++static IMG_UINT32 gpu_freq;
++#ifndef ENABLE_COMMON_DVFS
+ static IMG_UINT32 g_bottom_freq_id;
+ static IMG_UINT32 g_cust_boost_freq_id;
+ static IMG_UINT32 g_cust_upbound_freq_id;
+-
+-static IMG_UINT32 gpu_power;
+-static IMG_UINT32 gpu_dvfs_enable;
+-static IMG_UINT32 gpu_debug_enable;
+-
+-static IMG_UINT32 gpu_freq;
+-#ifndef ENABLE_COMMON_DVFS
+ static IMG_UINT32 gpu_bottom_freq;
+ static IMG_UINT32 gpu_cust_boost_freq;
+ static IMG_UINT32 gpu_cust_upbound_freq;

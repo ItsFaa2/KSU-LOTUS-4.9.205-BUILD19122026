@@ -3119,7 +3119,7 @@ MMU_UnmapPages (MMU_CONTEXT *psMMUContext,
 	IMG_DEV_VIRTADDR sDevVAddr = sDevVAddrBase;
 	IMG_DEV_PHYADDR sBackingPgDevPhysAddr;
 	IMG_BOOL bUnmap = IMG_TRUE, bDummyBacking = IMG_FALSE, bZeroBacking = IMG_FALSE;
-	IMG_CHAR *pcBackingPageName = NULL;
+	IMG_CHAR *pcBackingPageName __maybe_unused = NULL;
 
 #if defined(PDUMP)
 	PDUMPCOMMENT("Invalidate %d entries in page tables for virtual range: 0x%010"IMG_UINT64_FMTSPECX" to 0x%010"IMG_UINT64_FMTSPECX,

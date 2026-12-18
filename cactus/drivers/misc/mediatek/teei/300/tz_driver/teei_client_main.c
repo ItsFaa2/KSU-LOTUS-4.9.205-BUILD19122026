@@ -100,7 +100,7 @@
 #include "bootprof.h"
 #endif
 
-#if (CONFIG_MICROTRUST_TZ_DRIVER_MTK_BOOTPROF && CONFIG_MTPROF)
+#if defined(CONFIG_MICROTRUST_TZ_DRIVER_MTK_BOOTPROF) && defined(CONFIG_MTPROF)
 #define TEEI_BOOT_FOOTPRINT(str) log_boot(str)
 #else
 #define TEEI_BOOT_FOOTPRINT(str) IMSG_PRINTK("%s\n", str)
@@ -344,9 +344,8 @@ void secondary_boot_stage2(void *info)
 
 static void boot_stage2(void)
 {
-	int retVal = 0;
 
-	retVal = add_work_entry(BOOT_STAGE2, 0);
+	add_work_entry(BOOT_STAGE2, 0);
 }
 
 int switch_to_t_os_stages2(void)
@@ -429,7 +428,6 @@ void secondary_boot_stage1(void *info)
 
 static void boot_stage1(unsigned long vfs_addr, unsigned long tlog_addr)
 {
-	int retVal = 0;
 
 	boot_stage1_entry.vfs_phy_addr = vfs_addr;
 	boot_stage1_entry.tlog_phy_addr = tlog_addr;
@@ -437,7 +435,7 @@ static void boot_stage1(unsigned long vfs_addr, unsigned long tlog_addr)
 	/* with a wmb() */
 	wmb();
 
-	retVal = add_work_entry(BOOT_STAGE1,
+	add_work_entry(BOOT_STAGE1,
 				(unsigned long)(&boot_stage1_entry));
 
 	/* with a rmb() */
@@ -703,7 +701,6 @@ static void init_cmdbuf(unsigned long phy_address,
 			unsigned long bdrv_phy_address,
 			unsigned long tlog_phy_address)
 {
-	int retVal = 0;
 
 	init_cmdbuf_entry.phy_addr = phy_address;
 	init_cmdbuf_entry.fdrv_phy_addr = fdrv_phy_address;
@@ -716,7 +713,7 @@ static void init_cmdbuf(unsigned long phy_address,
 				(unsigned long)&init_cmdbuf_entry
 				+ sizeof(struct init_cmdbuf_struct));
 
-	retVal = add_work_entry(INIT_CMD_CALL,
+	add_work_entry(INIT_CMD_CALL,
 				(unsigned long)(&init_cmdbuf_entry));
 
 	/* with a rmb() */
@@ -728,13 +725,13 @@ int set_soter_version(void)
 	unsigned int versionlen = 0;
 	char *version = NULL;
 
-	memcpy(&versionlen, message_buff, sizeof(unsigned int));
+	memcpy(&versionlen, (void *)message_buff, sizeof(unsigned int));
 	if (versionlen > 0 && versionlen < 100) {
 		version = kmalloc(versionlen + 1, GFP_KERNEL);
 		if (version == NULL)
 			return -1;
 		memset(version, 0, versionlen + 1);
-		memcpy(version, message_buff + 4, versionlen);
+		memcpy(version, (void *)(message_buff + 4), versionlen);
 	} else {
 		return -2;
 	}

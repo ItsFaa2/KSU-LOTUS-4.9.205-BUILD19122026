@@ -1,0 +1,11 @@
+diff --git a/cactus/drivers/misc/mediatek/gpu/gpu_rgx/m1.11ED5425693/services/system/rgx_mtk/mtk_pp.c b/cactus/drivers/misc/mediatek/gpu/gpu_rgx/m1.11ED5425693/services/system/rgx_mtk/mtk_pp.c
+--- a/cactus/drivers/misc/mediatek/gpu/gpu_rgx/m1.11ED5425693/services/system/rgx_mtk/mtk_pp.c
++++ b/cactus/drivers/misc/mediatek/gpu/gpu_rgx/m1.11ED5425693/services/system/rgx_mtk/mtk_pp.c
+@@ -408,7 +408,4 @@ static void MTKPP_WORKR_Handle(struct work_struct *_psWork)
+ 	int bug_on;
+ 	struct MTKPP_WORKQUEUE_WORKER *psWork =
+ 		container_of(_psWork, struct MTKPP_WORKQUEUE_WORKER, sWork);
+-
+-	/* avoid the build warnning */
+-	psWork = psWork;
+ 	bug_on = psWork->bug_on;

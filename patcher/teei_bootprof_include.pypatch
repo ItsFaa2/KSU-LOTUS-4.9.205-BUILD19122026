@@ -1,0 +1,5 @@
+# pypatch v1
+--- drivers/misc/mediatek/teei/300/tz_driver/Makefile
++++ drivers/misc/mediatek/teei/300/tz_driver/Makefile
+14- ccflags-y += -I$(src)/../common/include
+14+ ccflags-y += -I$(src)/../common/include -I$(src)/../../../mtprof

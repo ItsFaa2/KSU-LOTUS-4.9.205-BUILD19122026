@@ -88,12 +88,8 @@ int find_lowest_rq_in_hmp(struct task_struct *task, struct cpumask *lowest_mask)
 
 int select_task_rq_rt_boost(struct task_struct *p, int cpu)
 {
-	struct task_struct *curr;
-	struct rq *rq;
 
-	rq = cpu_rq(cpu);
 	rcu_read_lock();
-	curr = READ_ONCE(rq->curr); /* unlocked access */
 
 	if ((p->nr_cpus_allowed > 1) || cpu_isolated(cpu)) {
 		int target = find_lowest_rq(p);

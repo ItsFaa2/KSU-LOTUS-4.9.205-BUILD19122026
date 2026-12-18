@@ -197,7 +197,7 @@ int __teei_smc_call(unsigned long local_smc_cmd,
 		int *error_code,
 		struct semaphore *psema)
 {
-	int ret = 50;
+
 	void *smc_cmd_phys = 0;
 	struct teei_smc_cmd *smc_cmd = NULL;
 
@@ -297,7 +297,7 @@ int __teei_smc_call(unsigned long local_smc_cmd,
 	}
 
 	forward_call_flag = GLSCH_LOW;
-	ret = teei_smc(0, (unsigned long)smc_cmd_phys,
+	teei_smc(0, (unsigned long)smc_cmd_phys,
 				sizeof(struct teei_smc_cmd), NQ_VALID);
 
 	/* down(psema); */

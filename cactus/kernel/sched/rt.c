@@ -1547,8 +1547,12 @@ static int find_lowest_rq(struct task_struct *task);
 static int
 select_task_rq_rt(struct task_struct *p, int cpu, int sd_flag, int flags)
 {
+#ifndef CONFIG_MTK_SCHED_INTEROP
 	struct task_struct *curr;
+#endif
+#ifndef CONFIG_MTK_SCHED_INTEROP
 	struct rq *rq;
+#endif
 
 	/* For anything but wake ups, just return the task_cpu */
 	if (sd_flag != SD_BALANCE_WAKE && sd_flag != SD_BALANCE_FORK
@@ -1558,10 +1562,14 @@ select_task_rq_rt(struct task_struct *p, int cpu, int sd_flag, int flags)
 	if (sched_rt_boost())
 		return select_task_rq_rt_boost(p, cpu);
 
+#ifndef CONFIG_MTK_SCHED_INTEROP
 	rq = cpu_rq(cpu);
+#endif
 
 	rcu_read_lock();
+#ifndef CONFIG_MTK_SCHED_INTEROP
 	curr = READ_ONCE(rq->curr); /* unlocked access */
+#endif
 
 	/*
 	 * If the current task on @p's runqueue is an RT task, then

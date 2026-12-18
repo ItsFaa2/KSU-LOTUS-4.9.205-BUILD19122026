@@ -168,11 +168,11 @@ void secondary_load_func(void)
 
 void load_func(struct work_struct *entry)
 {
-	int retVal = 0;
+
 
 	vfs_thread_function(boot_vfs_addr, 0, 0);
 	down(&smc_lock);
-	retVal = add_work_entry(LOAD_FUNC, 0);
+	add_work_entry(LOAD_FUNC, 0);
 }
 
 void work_func(struct work_struct *entry)
@@ -234,7 +234,7 @@ static irqreturn_t ut_drv_irq_handler(int irq, void *dev)
 {
 	int irq_id = 0;
 	int retVal = 0;
-	struct tz_driver_state *s = get_tz_drv_state();
+
 
 	/* Get the interrupt ID */
 	irq_id = teei_secure_call(N_GET_NON_IRQ_NUM, 0, 0, 0);

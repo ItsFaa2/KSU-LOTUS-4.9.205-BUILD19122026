@@ -1,0 +1,7 @@
+# pypatch v2
+--- net/ipv4/netfilter/ip_tables.c
++++ net/ipv4/netfilter/ip_tables.c
+[replace 1381]
+- \T1struct xt_target *target;
+[replace 1400]
+- \T1target = t->u.kernel.target;

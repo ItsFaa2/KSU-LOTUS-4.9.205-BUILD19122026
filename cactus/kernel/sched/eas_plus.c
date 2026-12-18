@@ -564,7 +564,7 @@ static struct sched_entity
 {
 	int num_tasks = idle_prefer_max_tasks;
 	const struct cpumask *hmp_target_mask = NULL;
-	int target_capacity, src_capacity;
+	int src_capacity;
 	struct cfs_rq *cfs_rq;
 	struct sched_entity *se;
 
@@ -578,7 +578,6 @@ static struct sched_entity
 	 *	b. task_capacity > belonged CPU
 	 */
 	src_capacity = capacity_orig_of(cpu);
-	target_capacity = capacity_orig_of(target_cpu);
 	cfs_rq = &cpu_rq(cpu)->cfs;
 	se = __pick_first_entity(cfs_rq);
 	while (num_tasks && se) {
@@ -1024,10 +1023,8 @@ static unsigned int aggressive_idle_pull(int this_cpu)
 #ifdef CONFIG_MTK_SCHED_BOOST
 static void select_task_prefer_cpu_fair(struct task_struct *p, int *result)
 {
-	int task_prefer;
 	int cpu, new_cpu;
 
-	task_prefer = cpu_prefer(p);
 
 	cpu = (*result & LB_CPU_MASK);
 

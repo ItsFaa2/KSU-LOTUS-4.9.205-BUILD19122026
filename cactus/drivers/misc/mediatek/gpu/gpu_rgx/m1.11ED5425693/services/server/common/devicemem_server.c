@@ -663,7 +663,6 @@ DevmemIntMapPMR(DEVMEMINT_HEAP *psDevmemHeap,
 	IMG_DEVMEM_SIZE_T uiAllocationSize;
 	IMG_UINT32 uiLog2HeapContiguity = psDevmemHeap->uiLog2PageSize;
 	IMG_BOOL bIsSparse = IMG_FALSE, bNeedBacking = IMG_FALSE;
-	PVRSRV_DEVICE_NODE *psDevNode;
 	PMR_FLAGS_T uiPMRFlags;
 	PVRSRV_DEF_PAGE *psDefPage;
 	IMG_CHAR *pszPageName;
@@ -679,7 +678,6 @@ DevmemIntMapPMR(DEVMEMINT_HEAP *psDevmemHeap,
 		eError = PVRSRV_ERROR_INVALID_PARAMS;
 		goto e0;
 	}
-	psDevNode = psDevmemHeap->psDevmemCtx->psDevNode;
 
 	/* allocate memory to record the mapping info */
 	psMapping = OSAllocMem(sizeof *psMapping);

@@ -4029,7 +4029,7 @@ PVRSRV_ERROR IMG_CALLCONV PVRSRVVzRegisterFirmwarePhysHeap(PVRSRV_DEVICE_NODE *p
 															IMG_UINT32 uiOSID)
 {
 	PVRSRV_DEVICE_PHYS_HEAP_ORIGIN eHeapOrigin;
-	PHYS_HEAP *psPhysHeap;
+	PHYS_HEAP *psPhysHeap __maybe_unused;
 	PVRSRV_ERROR eError;
 
 	/*

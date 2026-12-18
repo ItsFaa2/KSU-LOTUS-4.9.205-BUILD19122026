@@ -1,0 +1,63 @@
+# pypatch v1
+--- drivers/misc/mediatek/gpu/gpu_rgx/m1.11ED5425693/services/server/common/mmu_common.c
++++ drivers/misc/mediatek/gpu/gpu_rgx/m1.11ED5425693/services/server/common/mmu_common.c
+# REPLACE 3122: edit the + line; - preserves exact source
+3122-	IMG_CHAR *pcBackingPageName = NULL;
+3122+	IMG_CHAR *pcBackingPageName = NULL;
+# REPLACE 3123: edit the + line; - preserves exact source
+3123--
+3123+
+# REPLACE 3124: edit the + line; - preserves exact source
+3124- #if defined(PDUMP)
+3124+ #if defined(PDUMP)
+# REPLACE 3125: edit the + line; - preserves exact source
+3125-	PDUMPCOMMENT("Invalidate %d entries in page tables for virtual range: 0x%010"IMG_UINT64_FMTSPECX" to 0x%010"IMG_UINT64_FMTSPECX,
+3125+	PDUMPCOMMENT("Invalidate %d entries in page tables for virtual range: 0x%010"IMG_UINT64_FMTSPECX" to 0x%010"IMG_UINT64_FMTSPECX,
+# REPLACE 3126: edit the + line; - preserves exact source
+3126-	             ui32PageCount,
+3126+	             ui32PageCount,
+# REPLACE 3127: edit the + line; - preserves exact source
+3127-	             (IMG_UINT64)sDevVAddr.uiAddr,
+3127+	             (IMG_UINT64)sDevVAddr.uiAddr,
+# REPLACE 3128: edit the + line; - preserves exact source
+3128-	             ((IMG_UINT64)sDevVAddr.uiAddr) + (uiPageSize*ui32PageCount)-1);
+3128+	             ((IMG_UINT64)sDevVAddr.uiAddr) + (uiPageSize*ui32PageCount)-1);
+# REPLACE 3129: edit the + line; - preserves exact source
+3129- #endif
+3129+ #endif
+# REPLACE 3130: edit the + line; - preserves exact source
+3130-	bDummyBacking = PVRSRV_IS_SPARSE_DUMMY_BACKING_REQUIRED(uiMemAllocFlags);
+3130+	bDummyBacking = PVRSRV_IS_SPARSE_DUMMY_BACKING_REQUIRED(uiMemAllocFlags);
+# REPLACE 3131: edit the + line; - preserves exact source
+3131-	bZeroBacking = PVRSRV_IS_SPARSE_ZERO_BACKING_REQUIRED(uiMemAllocFlags);
+3131+	bZeroBacking = PVRSRV_IS_SPARSE_ZERO_BACKING_REQUIRED(uiMemAllocFlags);
+# REPLACE 3132: edit the + line; - preserves exact source
+3132--
+3132+
+# REPLACE 3133: edit the + line; - preserves exact source
+3133-	if (bZeroBacking)
+3133+	if (bZeroBacking)
+# REPLACE 3134: edit the + line; - preserves exact source
+3134-	{
+3134+	{
+# REPLACE 3135: edit the + line; - preserves exact source
+3135-		sBackingPgDevPhysAddr.uiAddr = psMMUContext->psDevNode->sDevZeroPage.ui64PgPhysAddr;
+3135+		sBackingPgDevPhysAddr.uiAddr = psMMUContext->psDevNode->sDevZeroPage.ui64PgPhysAddr;
+# REPLACE 3136: edit the + line; - preserves exact source
+3136-		pcBackingPageName = DEV_ZERO_PAGE;
+3136+		pcBackingPageName = DEV_ZERO_PAGE;
+# REPLACE 3137: edit the + line; - preserves exact source
+3137-	}
+3137+	}
+# REPLACE 3138: edit the + line; - preserves exact source
+3138-	else
+3138+	else
+# REPLACE 3139: edit the + line; - preserves exact source
+3139-	{
+3139+	{
+# REPLACE 3140: edit the + line; - preserves exact source
+3140-		sBackingPgDevPhysAddr.uiAddr = psMMUContext->psDevNode->sDummyPage.ui64PgPhysAddr;
+3140+		sBackingPgDevPhysAddr.uiAddr = psMMUContext->psDevNode->sDummyPage.ui64PgPhysAddr;
+# REPLACE 3141: edit the + line; - preserves exact source
+3141-		pcBackingPageName = DUMMY_PAGE;
+3141+		pcBackingPageName = DUMMY_PAGE;
