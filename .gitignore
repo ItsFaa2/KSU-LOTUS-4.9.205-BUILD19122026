@@ -69,3 +69,6 @@ __pycache__/
 
 # Local patch collection
 /patcher/
+
+# Local boot images and unpack/repack artifacts
+/boot/
