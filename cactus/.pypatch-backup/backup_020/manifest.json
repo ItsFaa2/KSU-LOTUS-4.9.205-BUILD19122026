@@ -1,0 +1,30 @@
+{
+  "format": "pypatch-backup",
+  "version": 3,
+  "layout": "project",
+  "id": "backup_020",
+  "tool_version": "2.0.2",
+  "created": "2026-12-17T23:00:28.712007+00:00",
+  "patch_file": "/root/kernel-source/patcher/arp_tables_target.pypatch",
+  "patch_version": 2,
+  "target": "/root/kernel-source/cactus",
+  "original_dir": "original_files",
+  "dirs": [],
+  "files": [
+    {
+      "path": "net/ipv4/netfilter/arp_tables.c",
+      "existed": true,
+      "after_exists": true,
+      "after_sha256": "d71689e6c9a69864da1bd14e9ae73cd62709173d8c9fe7bb7d873f79d3812e32",
+      "after_size": 40867,
+      "sha256": "3dbd63dbb402fec4f1abd802dbb089ab6defcfe1e450d5c8cc489f6780125048",
+      "size": 40924,
+      "mode": 420,
+      "original": "original_files/net/ipv4/netfilter/arp_tables.c"
+    }
+  ],
+  "undo": {
+    "target": "/root/kernel-source/cactus",
+    "dirs": []
+  }
+}

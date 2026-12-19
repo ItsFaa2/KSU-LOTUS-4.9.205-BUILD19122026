@@ -1,0 +1,30 @@
+{
+  "format": "pypatch-backup",
+  "version": 3,
+  "layout": "project",
+  "id": "backup_006",
+  "tool_version": "2.0.2",
+  "created": "2026-12-17T21:46:00.123027+00:00",
+  "patch_file": "/root/kernel-source/patcher/osfunc_2.pypatch",
+  "patch_version": 2,
+  "target": "/root/kernel-source/cactus",
+  "original_dir": "original_files",
+  "dirs": [],
+  "files": [
+    {
+      "path": "drivers/misc/mediatek/gpu/gpu_rgx/m1.11ED5425693/services/server/env/linux/osfunc.c",
+      "existed": true,
+      "after_exists": true,
+      "after_sha256": "7e1aabcf2a9852a132add2fa5fc39663252fae623da53c26d1de3f5e34ca02f1",
+      "after_size": 51963,
+      "sha256": "37c85c21d87faa41915921240b013d93988c2c4998acf0df2b146d645f939b86",
+      "size": 52036,
+      "mode": 420,
+      "original": "original_files/drivers/misc/mediatek/gpu/gpu_rgx/m1.11ED5425693/services/server/env/linux/osfunc.c"
+    }
+  ],
+  "undo": {
+    "target": "/root/kernel-source/cactus",
+    "dirs": []
+  }
+}

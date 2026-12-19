@@ -1,0 +1,30 @@
+{
+  "format": "pypatch-backup",
+  "version": 3,
+  "layout": "project",
+  "id": "backup_011",
+  "tool_version": "2.0.2",
+  "created": "2026-12-17T22:31:18.888476+00:00",
+  "patch_file": "/root/kernel-source/patcher/teei_tz_dcih_include.pypatch",
+  "patch_version": 1,
+  "target": "/root/kernel-source/cactus",
+  "original_dir": "original_files",
+  "dirs": [],
+  "files": [
+    {
+      "path": "drivers/misc/mediatek/teei/300/tz_driver/Makefile",
+      "existed": true,
+      "after_exists": true,
+      "after_sha256": "373127765093075783d6921278f83b6b97f7dd824f24d947e2988c9da25e848a",
+      "after_size": 1102,
+      "sha256": "87ba9f2e8c66f9a5e0c1e9a039663f507106d24335b7cb7cd99bd5cddaa3b32c",
+      "size": 1082,
+      "mode": 420,
+      "original": "original_files/drivers/misc/mediatek/teei/300/tz_driver/Makefile"
+    }
+  ],
+  "undo": {
+    "target": "/root/kernel-source/cactus",
+    "dirs": []
+  }
+}

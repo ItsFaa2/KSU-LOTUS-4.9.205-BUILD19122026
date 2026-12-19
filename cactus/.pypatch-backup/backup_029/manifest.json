@@ -1,0 +1,30 @@
+{
+  "format": "pypatch-backup",
+  "version": 3,
+  "layout": "project",
+  "id": "backup_029",
+  "tool_version": "2.0.2",
+  "created": "2026-12-19T11:51:28.522896+00:00",
+  "patch_file": "/root/kernel-source/patcher/ksu_path_umount_4_9_205.pypatch",
+  "patch_version": 2,
+  "target": "/root/kernel-source/cactus",
+  "original_dir": "original_files",
+  "dirs": [],
+  "files": [
+    {
+      "path": "fs/namespace.c",
+      "existed": true,
+      "after_exists": true,
+      "after_sha256": "037ab4b6dd0e1b614078b9465eabcac6b83550041db77da23683b88499f65ad9",
+      "after_size": 88974,
+      "sha256": "42cee7493928d54b180fce3e2c68610a1a709c930e0bf986dc706371a5c6becd",
+      "size": 88197,
+      "mode": 420,
+      "original": "original_files/fs/namespace.c"
+    }
+  ],
+  "undo": {
+    "target": "/root/kernel-source/cactus",
+    "dirs": []
+  }
+}

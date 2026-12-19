@@ -1,0 +1,30 @@
+{
+  "format": "pypatch-backup",
+  "version": 3,
+  "layout": "project",
+  "id": "backup_005",
+  "tool_version": "2.0.2",
+  "created": "2026-12-17T21:29:43.966463+00:00",
+  "patch_file": "/root/kernel-source/patcher/pvr_fence.pypatch",
+  "patch_version": 2,
+  "target": "/root/kernel-source/cactus",
+  "original_dir": "original_files",
+  "dirs": [],
+  "files": [
+    {
+      "path": "drivers/misc/mediatek/gpu/gpu_rgx/m1.11ED5425693/kernel/drivers/staging/imgtec/pvr_fence.c",
+      "existed": true,
+      "after_exists": true,
+      "after_sha256": "225a86015ba9b14bc46511867f9577cee8dac89f91c14d60d50997a143be7bf0",
+      "after_size": 33055,
+      "sha256": "313776cdb16ff7918e3ab3a5b4a053da9495ac1ef25359e2c42684a3c1a5620f",
+      "size": 33138,
+      "mode": 420,
+      "original": "original_files/drivers/misc/mediatek/gpu/gpu_rgx/m1.11ED5425693/kernel/drivers/staging/imgtec/pvr_fence.c"
+    }
+  ],
+  "undo": {
+    "target": "/root/kernel-source/cactus",
+    "dirs": []
+  }
+}

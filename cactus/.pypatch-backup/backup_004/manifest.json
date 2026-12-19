@@ -1,0 +1,30 @@
+{
+  "format": "pypatch-backup",
+  "version": 3,
+  "layout": "project",
+  "id": "backup_004",
+  "tool_version": "2.0.2",
+  "created": "2026-12-17T21:27:53.648125+00:00",
+  "patch_file": "/root/kernel-source/patcher/tlclient.pypatch",
+  "patch_version": 2,
+  "target": "/root/kernel-source/cactus",
+  "original_dir": "original_files",
+  "dirs": [],
+  "files": [
+    {
+      "path": "drivers/misc/mediatek/gpu/gpu_rgx/m1.11ED5425693/services/shared/common/tlclient.c",
+      "existed": true,
+      "after_exists": true,
+      "after_sha256": "7ece9148b313f6f2222a21405e3efcf6d4c2f0b3d2cf2c9e1ea23d5ba0cceb2d",
+      "after_size": 15886,
+      "sha256": "417cd3eb3f471f03fe26a64a7597b1881ef1ca9ec60ab268bc5cbe7ab8542888",
+      "size": 16052,
+      "mode": 420,
+      "original": "original_files/drivers/misc/mediatek/gpu/gpu_rgx/m1.11ED5425693/services/shared/common/tlclient.c"
+    }
+  ],
+  "undo": {
+    "target": "/root/kernel-source/cactus",
+    "dirs": []
+  }
+}

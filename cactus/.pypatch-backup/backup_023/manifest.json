@@ -1,0 +1,30 @@
+{
+  "format": "pypatch-backup",
+  "version": 3,
+  "layout": "project",
+  "id": "backup_023",
+  "tool_version": "2.0.2",
+  "created": "2026-12-18T07:31:26.156044+00:00",
+  "patch_file": "/root/kernel-source/patcher/debug_aee_sched_include.pypatch",
+  "patch_version": 2,
+  "target": "/root/kernel-source/cactus",
+  "original_dir": "original_files",
+  "dirs": [],
+  "files": [
+    {
+      "path": "kernel/sched/debug_aee.c",
+      "existed": true,
+      "after_exists": true,
+      "after_sha256": "59185d3499121d09f6625d0a06c691e3c7b665558e7bcdb4f6bfae87bbbaa661",
+      "after_size": 19252,
+      "sha256": "ed84ea1579e94849e0a53c600617497d51f43fd03866a5994c4a285b5c6d11ff",
+      "size": 19271,
+      "mode": 420,
+      "original": "original_files/kernel/sched/debug_aee.c"
+    }
+  ],
+  "undo": {
+    "target": "/root/kernel-source/cactus",
+    "dirs": []
+  }
+}

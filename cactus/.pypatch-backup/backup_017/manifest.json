@@ -1,0 +1,30 @@
+{
+  "format": "pypatch-backup",
+  "version": 3,
+  "layout": "project",
+  "id": "backup_017",
+  "tool_version": "2.0.2",
+  "created": "2026-12-17T22:50:15.391876+00:00",
+  "patch_file": "/root/kernel-source/patcher/route_log_martians.pypatch",
+  "patch_version": 2,
+  "target": "/root/kernel-source/cactus",
+  "original_dir": "original_files",
+  "dirs": [],
+  "files": [
+    {
+      "path": "net/ipv4/route.c",
+      "existed": true,
+      "after_exists": true,
+      "after_sha256": "c3de41d79477b930e3a06270cd6b0bfad3a0d6e0e7f599cc6915d14200e42055",
+      "after_size": 75361,
+      "sha256": "b4a55d0ae20f3d3e8c8eb29034f1849ac6c71ce9e28c78be585199fec3efd10a",
+      "size": 75285,
+      "mode": 420,
+      "original": "original_files/net/ipv4/route.c"
+    }
+  ],
+  "undo": {
+    "target": "/root/kernel-source/cactus",
+    "dirs": []
+  }
+}

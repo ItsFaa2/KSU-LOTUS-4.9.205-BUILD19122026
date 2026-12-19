@@ -1,0 +1,30 @@
+{
+  "format": "pypatch-backup",
+  "version": 3,
+  "layout": "project",
+  "id": "backup_025",
+  "tool_version": "2.0.2",
+  "created": "2026-12-19T05:14:43.842850+00:00",
+  "patch_file": "/root/kernel-source/patcher/arm64-debugmonitors-default.pypatch",
+  "patch_version": 2,
+  "target": "/root/kernel-source/cactus",
+  "original_dir": "original_files",
+  "dirs": [],
+  "files": [
+    {
+      "path": "arch/arm64/kernel/debug-monitors.c",
+      "existed": true,
+      "after_exists": true,
+      "after_sha256": "30daec7be6a0358608ba6ed850b3823ec7d1558076fb5af07308d004fcadc634",
+      "after_size": 10416,
+      "sha256": "9d1565d5a2d1866d1f32200c2fa91aa6867e115dae388b5fda571f670a0580c7",
+      "size": 10409,
+      "mode": 420,
+      "original": "original_files/arch/arm64/kernel/debug-monitors.c"
+    }
+  ],
+  "undo": {
+    "target": "/root/kernel-source/cactus",
+    "dirs": []
+  }
+}

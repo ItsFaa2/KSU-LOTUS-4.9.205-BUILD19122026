@@ -1,0 +1,30 @@
+{
+  "format": "pypatch-backup",
+  "version": 3,
+  "layout": "project",
+  "id": "backup_013",
+  "tool_version": "2.0.2",
+  "created": "2026-12-17T22:43:29.084582+00:00",
+  "patch_file": "/root/kernel-source/patcher/teei_irq_load_func.pypatch",
+  "patch_version": 2,
+  "target": "/root/kernel-source/cactus",
+  "original_dir": "original_files",
+  "dirs": [],
+  "files": [
+    {
+      "path": "drivers/misc/mediatek/teei/300/tz_driver/irq_register.c",
+      "existed": true,
+      "after_exists": true,
+      "after_sha256": "5de51462a50879c02246907ce12612ccb107861f7e32051bb253dfedbadd6707",
+      "after_size": 6084,
+      "sha256": "283237dac70e72505828bffbf3b81405e0710fa71aef445c0c4a93d868e41c9c",
+      "size": 6109,
+      "mode": 420,
+      "original": "original_files/drivers/misc/mediatek/teei/300/tz_driver/irq_register.c"
+    }
+  ],
+  "undo": {
+    "target": "/root/kernel-source/cactus",
+    "dirs": []
+  }
+}

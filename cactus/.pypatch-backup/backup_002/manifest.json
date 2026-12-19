@@ -1,0 +1,30 @@
+{
+  "format": "pypatch-backup",
+  "version": 3,
+  "layout": "project",
+  "id": "backup_002",
+  "tool_version": "2.0.2",
+  "created": "2026-12-17T14:49:11.077953+00:00",
+  "patch_file": "/root/kernel-source/patcher/htb_debug_1.pypatch",
+  "patch_version": 2,
+  "target": "/root/kernel-source/cactus",
+  "original_dir": "original_files",
+  "dirs": [],
+  "files": [
+    {
+      "path": "drivers/misc/mediatek/gpu/gpu_rgx/m1.11ED5425693/services/server/env/linux/htb_debug.c",
+      "existed": true,
+      "after_exists": true,
+      "after_sha256": "4b9354ad17e2acb9eaf4a49555e121afbf0d356c1dcbd66e1fc255b2cf2a9a9a",
+      "after_size": 37362,
+      "sha256": "3424cda7e54b71481582ec5a86ea7ef600bdf6585365ad06f51db7902693a7f9",
+      "size": 37501,
+      "mode": 420,
+      "original": "original_files/drivers/misc/mediatek/gpu/gpu_rgx/m1.11ED5425693/services/server/env/linux/htb_debug.c"
+    }
+  ],
+  "undo": {
+    "target": "/root/kernel-source/cactus",
+    "dirs": []
+  }
+}

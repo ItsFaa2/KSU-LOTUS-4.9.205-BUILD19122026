@@ -1,0 +1,30 @@
+{
+  "format": "pypatch-backup",
+  "version": 3,
+  "layout": "project",
+  "id": "backup_019",
+  "tool_version": "2.0.2",
+  "created": "2026-12-17T22:58:32.661344+00:00",
+  "patch_file": "/root/kernel-source/patcher/ip_tables_target.pypatch",
+  "patch_version": 2,
+  "target": "/root/kernel-source/cactus",
+  "original_dir": "original_files",
+  "dirs": [],
+  "files": [
+    {
+      "path": "net/ipv4/netfilter/ip_tables.c",
+      "existed": true,
+      "after_exists": true,
+      "after_sha256": "e4641107c555419f268676868a18e0cac7a53a7f4a06ecef3155d4ae5aecf4e5",
+      "after_size": 48499,
+      "sha256": "01e0cc3b435fe5d5bb751e38900ead77caf0b871dbdd3c9affaa895e8cd27ecb",
+      "size": 48556,
+      "mode": 420,
+      "original": "original_files/net/ipv4/netfilter/ip_tables.c"
+    }
+  ],
+  "undo": {
+    "target": "/root/kernel-source/cactus",
+    "dirs": []
+  }
+}

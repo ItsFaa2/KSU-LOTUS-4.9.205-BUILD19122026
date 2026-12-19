@@ -1,0 +1,30 @@
+{
+  "format": "pypatch-backup",
+  "version": 3,
+  "layout": "project",
+  "id": "backup_024",
+  "tool_version": "2.0.2",
+  "created": "2026-12-18T09:45:16.769153+00:00",
+  "patch_file": "/root/kernel-source/patcher/debug_aee_duplicate_helpers.pypatch",
+  "patch_version": 2,
+  "target": "/root/kernel-source/cactus",
+  "original_dir": "original_files",
+  "dirs": [],
+  "files": [
+    {
+      "path": "kernel/sched/debug_aee.c",
+      "existed": true,
+      "after_exists": true,
+      "after_sha256": "b4f73f09886afbd884da18857cb7a90f635ece497d106c4b39fa519f4129f1c7",
+      "after_size": 18338,
+      "sha256": "59185d3499121d09f6625d0a06c691e3c7b665558e7bcdb4f6bfae87bbbaa661",
+      "size": 19252,
+      "mode": 420,
+      "original": "original_files/kernel/sched/debug_aee.c"
+    }
+  ],
+  "undo": {
+    "target": "/root/kernel-source/cactus",
+    "dirs": []
+  }
+}

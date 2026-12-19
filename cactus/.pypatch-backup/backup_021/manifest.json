@@ -1,0 +1,30 @@
+{
+  "format": "pypatch-backup",
+  "version": 3,
+  "layout": "project",
+  "id": "backup_021",
+  "tool_version": "2.0.2",
+  "created": "2026-12-17T23:04:30.581544+00:00",
+  "patch_file": "/root/kernel-source/patcher/exthdrs_core_len.pypatch",
+  "patch_version": 2,
+  "target": "/root/kernel-source/cactus",
+  "original_dir": "original_files",
+  "dirs": [],
+  "files": [
+    {
+      "path": "net/ipv6/exthdrs_core.c",
+      "existed": true,
+      "after_exists": true,
+      "after_sha256": "32b87cf6c03981b9957eb0895b43e4413a4db5611d1232aea867a3c8b1568265",
+      "after_size": 7763,
+      "sha256": "3732585449efabe5bbce383020553b4d25c3e143b534112c2e6ef1d238ea6619",
+      "size": 7825,
+      "mode": 420,
+      "original": "original_files/net/ipv6/exthdrs_core.c"
+    }
+  ],
+  "undo": {
+    "target": "/root/kernel-source/cactus",
+    "dirs": []
+  }
+}

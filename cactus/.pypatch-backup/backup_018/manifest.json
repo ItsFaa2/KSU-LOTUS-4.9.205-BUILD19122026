@@ -1,0 +1,30 @@
+{
+  "format": "pypatch-backup",
+  "version": 3,
+  "layout": "project",
+  "id": "backup_018",
+  "tool_version": "2.0.2",
+  "created": "2026-12-17T22:54:22.860738+00:00",
+  "patch_file": "/root/kernel-source/patcher/nf_reject_ipv4_oiph.pypatch",
+  "patch_version": 2,
+  "target": "/root/kernel-source/cactus",
+  "original_dir": "original_files",
+  "dirs": [],
+  "files": [
+    {
+      "path": "net/ipv4/netfilter/nf_reject_ipv4.c",
+      "existed": true,
+      "after_exists": true,
+      "after_sha256": "1fee97c493b1ca77cf455912cad6cf04c9ffbe562422389dc71ea74aded620f7",
+      "after_size": 5047,
+      "sha256": "76bf2f6688a34a52f8990e0cc3a2dd2486ab4fe541e3df08b2d1903e51244f33",
+      "size": 5098,
+      "mode": 420,
+      "original": "original_files/net/ipv4/netfilter/nf_reject_ipv4.c"
+    }
+  ],
+  "undo": {
+    "target": "/root/kernel-source/cactus",
+    "dirs": []
+  }
+}

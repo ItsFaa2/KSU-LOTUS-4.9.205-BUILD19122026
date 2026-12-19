@@ -1,0 +1,41 @@
+{
+  "format": "pypatch-backup",
+  "version": 3,
+  "layout": "project",
+  "id": "backup_022",
+  "tool_version": "2.0.2",
+  "created": "2026-12-18T00:24:25.359617+00:00",
+  "patch_file": "/root/kernel-source/patcher/topology_return_type.pypatch",
+  "patch_version": 2,
+  "target": "/root/kernel-source/cactus",
+  "original_dir": "original_files",
+  "dirs": [],
+  "files": [
+    {
+      "path": "arch/arm64/kernel/topology.c",
+      "existed": true,
+      "after_exists": true,
+      "after_sha256": "0bc98674a04d3d04a41b226f1600c57871a628ca7c3f137bd45f9fca58592763",
+      "after_size": 10642,
+      "sha256": "0aa5a4c09e5f2596a46df4e3b2d3b3ad33b3f0571232257db4b4454d7e3bb466",
+      "size": 10656,
+      "mode": 420,
+      "original": "original_files/arch/arm64/kernel/topology.c"
+    },
+    {
+      "path": "arch/arm/kernel/topology.c",
+      "existed": true,
+      "after_exists": true,
+      "after_sha256": "b8f7e010beff0ff2fe2356894f9653cb45412b7857bb9f9603137b381e692204",
+      "after_size": 11898,
+      "sha256": "ae8eed1a03c664ce2d87267caa61432b765f35bc9abb5066dceb116149a27c0b",
+      "size": 11912,
+      "mode": 420,
+      "original": "original_files/arch/arm/kernel/topology.c"
+    }
+  ],
+  "undo": {
+    "target": "/root/kernel-source/cactus",
+    "dirs": []
+  }
+}
