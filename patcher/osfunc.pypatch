@@ -1,8 +1,0 @@
-# pypatch v2
---- drivers/misc/mediatek/gpu/gpu_rgx/m1.11ED5425693/services/server/env/linux/osfunc.c
-+++ drivers/misc/mediatek/gpu/gpu_rgx/m1.11ED5425693/services/server/env/linux/osfunc.c
-[replace 331]
--\T1IMG_UINT32\T1uiSize, uiPageCount=0;
-+\T1IMG_UINT32\T1uiPageCount=0;
-[delete 334]
--\T1uiSize = (uiPageCount * PAGE_SIZE);

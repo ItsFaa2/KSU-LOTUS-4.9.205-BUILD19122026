@@ -1,9 +1,0 @@
-# pypatch v2
---- drivers/misc/mediatek/gpu/gpu_rgx/m1.11ED5425693/services/shared/common/tlclient.c
-+++ drivers/misc/mediatek/gpu/gpu_rgx/m1.11ED5425693/services/shared/common/tlclient.c
-[delete 114]
--\T1IMG_UINT32 ui32MemFlags = PVRSRV_MEMALLOCFLAG_CPU_READABLE;
-[delete 151]
--\T1ui32MemFlags |= ui32Mode & PVRSRV_STREAM_FLAG_OPEN_WO ?
-[delete 152]
--\T1        PVRSRV_MEMALLOCFLAG_CPU_WRITEABLE : 0;

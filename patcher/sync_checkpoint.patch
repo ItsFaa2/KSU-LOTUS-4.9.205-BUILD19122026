@@ -1,8 +1,0 @@
-diff --git a/cactus/drivers/misc/mediatek/gpu/gpu_rgx/m1.11ED5425693/services/server/common/sync_checkpoint.c b/cactus/drivers/misc/mediatek/gpu/gpu_rgx/m1.11ED5425693/services/server/common/sync_checkpoint.c
---- a/cactus/drivers/misc/mediatek/gpu/gpu_rgx/m1.11ED5425693/services/server/common/sync_checkpoint.c
-+++ b/cactus/drivers/misc/mediatek/gpu/gpu_rgx/m1.11ED5425693/services/server/common/sync_checkpoint.c
-@@ -1074,4 +1074,1 @@
--		IMG_INT iRf2 = 0;
--
--		iRf2 = OSAtomicRead(&psContext->hRefCount);
- 		SyncCheckpointContextUnref(psSyncCheckpointContext);

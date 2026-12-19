@@ -1,7 +1,0 @@
-# pypatch v2
---- net/ipv4/netfilter/nf_reject_ipv4.c
-+++ net/ipv4/netfilter/nf_reject_ipv4.c
-[replace 107]
-- \T1const struct iphdr *oiph;
-[replace 119]
-- \T1oiph = ip_hdr(oldskb);

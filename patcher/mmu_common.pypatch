@@ -1,5 +1,0 @@
-# pypatch v1
---- drivers/misc/mediatek/gpu/gpu_rgx/m1.11ED5425693/services/server/common/mmu_common.c
-+++ drivers/misc/mediatek/gpu/gpu_rgx/m1.11ED5425693/services/server/common/mmu_common.c
-3122-\e\tIMG_CHAR *pcBackingPageName = NULL;
-3122+\e\tIMG_CHAR *pcBackingPageName __maybe_unused = NULL;

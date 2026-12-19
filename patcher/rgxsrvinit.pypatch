@@ -1,5 +1,0 @@
-# pypatch v1
---- drivers/misc/mediatek/gpu/gpu_rgx/m1.11ED5425693/services/server/devices/rgx/rgxsrvinit.c
-+++ drivers/misc/mediatek/gpu/gpu_rgx/m1.11ED5425693/services/server/devices/rgx/rgxsrvinit.c
-1248-\e\tIMG_BOOL bAnyLogGroupConfigured;
-1258-\e\tbAnyLogGroupConfigured = ui32LogType ? IMG_TRUE : IMG_FALSE;
