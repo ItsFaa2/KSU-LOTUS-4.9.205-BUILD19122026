@@ -1,0 +1,22 @@
+# pypatch v2
+--- KernelSU/kernel/Makefile
++++ KernelSU/kernel/Makefile
+[replace 20]
+- ifeq ($(shell cd $(srctree)/$(src) && /usr/bin/env PATH="$$PATH":/usr/bin:/usr/local/bin git rev-parse --is-inside-work-tree 2>/dev/null),true)
+- $(shell cd $(srctree)/$(src); /usr/bin/env PATH="$$PATH":/usr/bin:/usr/local/bin [ -f ../.git/shallow ] && git fetch --unshallow)
+- KSU_GIT_VERSION := $(shell cd $(srctree)/$(src); /usr/bin/env PATH="$$PATH":/usr/bin:/usr/local/bin git rev-list --count HEAD)
+- # ksu_version: major * 10000 + git version + 200 for historical reasons
+- $(eval KSU_VERSION=$(shell expr 10000 + $(KSU_GIT_VERSION) + 200))
+- $(info -- KernelSU version: $(KSU_VERSION))
+- ccflags-y += -DKSU_VERSION=$(KSU_VERSION)
+- else # If there is no .git file, the default version will be passed.
+- $(warning "KSU_GIT_VERSION not defined! It is better to make KernelSU a git submodule!")
+- ccflags-y += -DKSU_VERSION=16
+- endif
++ # Embedded KernelSU snapshot: upstream v0.9.5
++ # Upstream commit count: 1672
++ KSU_GIT_VERSION := 1672
++ # ksu_version: major * 10000 + git version + 200 for historical reasons
++ KSU_VERSION := $(shell expr 10000 + $(KSU_GIT_VERSION) + 200)
++ $(info -- KernelSU version: $(KSU_VERSION))
++ ccflags-y += -DKSU_VERSION=$(KSU_VERSION)

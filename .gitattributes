@@ -1,2 +1,54 @@
-# CRLF or CR to LF
+# Default: all text files use LF
 * text=auto eol=lf
+
+# Source and configuration
+*.c text eol=lf
+*.h text eol=lf
+*.S text eol=lf
+*.s text eol=lf
+*.cc text eol=lf
+*.cpp text eol=lf
+*.hpp text eol=lf
+*.rs text eol=lf
+*.py text eol=lf
+*.sh text eol=lf
+*.bash text eol=lf
+*.mk text eol=lf
+*.dts text eol=lf
+*.dtsi text eol=lf
+*.yaml text eol=lf
+*.yml text eol=lf
+*.json text eol=lf
+*.toml text eol=lf
+*.md text eol=lf
+*.txt text eol=lf
+*.pypatch text eol=lf
+Makefile text eol=lf
+Kconfig text eol=lf
+
+# Binary files
+*.img binary
+*.bin binary
+*.dtb binary
+*.dtbo binary
+*.ko binary
+*.o binary
+*.a binary
+*.so binary
+*.gz binary
+*.xz binary
+*.zst binary
+*.zip binary
+*.cpio binary
+*.pdf binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.webp binary
+
+# Extensionless boot payloads
+/boot/kernel binary
+/boot/incremental-test/kernel binary
+/boot/incremental-test/kernel_dtb binary
+/boot/incremental-test/dtb binary

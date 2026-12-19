@@ -1,11 +1,68 @@
 # Kernel build output
+/out/
 /cactus/out/
 
-# Preserve original upstream Git metadata locally
-/cactus/.git.upstream-backup/
+# Boot image workspaces
+/boot/ksu-work/
+/boot/work/
+
+# Incremental extraction files
+/boot/incremental-test/dtb
+/boot/incremental-test/kernel
+/boot/incremental-test/kernel_dtb
+/boot/incremental-test/ramdisk.cpio
+
+# Build logs and state
+*.log
+*.log.*
+/build-clean.exit
+/build.log.kernelc-state/
+/compiler.log.kernelc-state/
+/push-trace.log
+
+# Kernel build artifacts
+*.o
+*.a
+*.so
+*.ko
+*.mod
+*.mod.c
+*.symvers
+*.order
+*.cmd
+*.d
+*.dtb
+*.dtbo
+*.Image
+*.map
+Module.symvers
+modules.order
+System.map
+vmlinux
+vmlinux.o
+built-in.a
+built-in.o
+compile_commands.json
 
 # Temporary files
 *.tmp
+*.bak
+*.orig
+*.rej
+*~
 *.swp
 *.swo
-*~
+
+# Editor / IDE
+.idea/
+.vscode/
+.cache/
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+
+# Preserve original upstream Git metadata locally
+/cactus/.git.upstream-backup/

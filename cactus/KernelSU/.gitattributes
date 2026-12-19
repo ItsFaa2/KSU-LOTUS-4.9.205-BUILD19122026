@@ -1,0 +1,3 @@
+*.bat eol=crlf
+# Force LF for Windows batch scripts
+/manager/gradlew.bat text eol=lf

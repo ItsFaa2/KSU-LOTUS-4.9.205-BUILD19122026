@@ -1,0 +1,6 @@
+# pypatch v2
+--- arch/arm64/kernel/debug-monitors.c
++++ arch/arm64/kernel/debug-monitors.c
+[replace 64]
+- static bool debug_enabled;
++ static bool debug_enabled = true;

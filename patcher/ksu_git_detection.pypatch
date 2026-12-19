@@ -1,0 +1,6 @@
+# pypatch v2
+--- KernelSU/kernel/Makefile
++++ KernelSU/kernel/Makefile
+[replace 20]
+- ifeq ($(shell test -e $(srctree)/$(src)/../.git; echo $$?),0)
++ ifeq ($(shell cd $(srctree)/$(src) && /usr/bin/env PATH="$$PATH":/usr/bin:/usr/local/bin git rev-parse --is-inside-work-tree 2>/dev/null),true)
